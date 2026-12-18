@@ -1,8 +1,8 @@
 ## Problème
 
-Du contenu professionnel sensible, lié à une mission en cours, fuitait
-hors du canal qui lui était dédié, avant qu'une règle de cloisonnement
-strict ne soit posée.
+Du contenu sensible, lié à un projet précis, fuitait hors du canal qui
+lui était dédié, avant qu'une règle de cloisonnement strict ne soit
+posée.
 
 ## Symptômes
 
@@ -11,8 +11,8 @@ ailleurs, dans des espaces à l'audience plus large.
 
 ## Conséquences
 
-Un risque de confidentialité réel : du contenu professionnel sensible
-visible par un public qui n'aurait jamais dû y avoir accès.
+Un risque de confidentialité réel : du contenu sensible visible par un
+public qui n'aurait jamais dû y avoir accès.
 
 ## Solution
 

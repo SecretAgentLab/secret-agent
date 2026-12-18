@@ -1,7 +1,7 @@
 ## Problème
 
-Les signaux automatiques d'un robot de trading polluaient un canal de
-discussion manuelle, avec des messages répétés annonçant l'absence de
+Les signaux d'un outil de surveillance automatisé polluaient un canal
+de discussion manuelle, avec des messages répétés annonçant l'absence de
 situation à traiter.
 
 ## Symptômes

@@ -40,9 +40,36 @@ rencontré s'y ajoutera.
 
 # Incidents, in depth
 
-Seven real incidents, the first batch of a series that will grow over
-time, each following the same template: Problem, Symptoms, Consequences,
-Fix, Rule that came out of it.
+25 real incidents, out of the 27 found since February 2026. The last two
+are deliberately kept unpublished, for confidentiality reasons. Each
+incident follows the same template: Problem, Symptoms, Consequences,
+Fix, Rule that came out of it. The detailed files are written in French.
 
-More incidents will be added in waves. This repository is alive, not a
-frozen snapshot.
+1. [Blocking search](01-recherche-bloquante.md), May 3, 2026
+2. [Invented protocol](02-protocole-invente.md), May 3, 2026
+3. [Duplicated messages](03-messages-dupliques.md), May 17, 2026
+4. [Scheduled tasks without alerts](04-taches-sans-alerte.md), June 1, 2026
+5. [Silent library](05-bibliotheque-silencieuse.md), November 14, 2026
+6. [Silent firewall](06-parefeu-silencieux.md), November 15, 2026
+7. [Shared credential](07-identifiant-partage.md), November 15, 2026
+8. [Inherited memory](08-memoire-heritee.md), before October 15, 2026
+9. [Dangerous rename](09-renommage-dangereux.md), October 15, 2026
+10. [Model reassignment](10-reaffectation-modeles.md), August 23 to October 15, 2026
+11. [Unmeasured verbosity](11-verbosite-non-mesuree.md), May 18, 2026
+12. [Generic file name](12-nom-fichier-generique.md), April 23, 2026
+13. [Session without context](13-session-sans-contexte.md), May 18, 2026
+14. [Double notification](14-double-notification.md), March 20-21, 2026
+15. [Incomplete fix](15-correction-incomplete.md), April 15-16, 2026
+16. [Overly broad fix](16-correctif-trop-large.md), April 20, 2026
+17. [Automated signals, noise](17-signaux-automatiques-bruit.md), April 30 to May 1, 2026
+18. [Unverified delivery](18-livraison-non-verifiee.md), May 21-22, 2026
+19. [Sensitive content leak](19-contenu-sensible-fuite.md), April 14, 2026
+20. [Automation outside its channel](20-automatisation-hors-canal.md), April 20-23, 2026
+21. [Broken convention](21-convention-cassee.md), April 23, 2026
+22. [Letter case not respected](22-casse-non-respectee.md), April 23, 2026
+23. [Format unreadable on mobile](23-format-illisible-mobile.md), April 30, 2026
+24. [Template not followed](24-gabarit-non-respecte.md), May 26, 2026
+25. [Skewed exercise](25-exercice-fausse.md), May 18, 2026
+
+This repository is alive, not a frozen snapshot: any new incident
+encountered will be added here.
