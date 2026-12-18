@@ -1,19 +1,39 @@
-[also read: README.md (version française)](README.md)
-
 # Secret Agent
 
-A system of 10 specialized AI agents that I design and run every day since
-February 2026. I am not a trained developer: I come from IT support, nine
-years on the field.
+[Français](README.md) · [Start here](commencer/premier-pas.md#english) · [Glossary](commencer/glossaire.md)
 
-**What you'll find here:** real incidents documented with their cause and
-fix (`## What broke`), a full case study PDF telling that story
-(`etude-de-cas.pdf`), real code that applies the governance rules described
-below (`code/`), and a security checklist you can copy for your own agent
-fleet (`gouvernance/regles-a-copier.md`). This repository shows the
-architecture, the rules, and what broke along the way, not a demo.
+**Understand AI. Stay responsible for what it does.**
 
-## Today's numbers (recounted on November 14, 2026)
+An assistant reads “refund requested” and writes “refund approved”.
+Would you send that message? Before asking for a better answer, find
+the word the assistant had no evidence for.
+
+**[Try the first exercise](commencer/premier-pas.md#english)** · No code,
+installation, personal data or AI account required.
+
+## What do you want to do?
+
+| Your goal | Start here |
+|---|---|
+| I am new to AI | [Check a claim against a source](commencer/premier-pas.md#english) |
+| I use an assistant | [Pick an instruction to copy](prompts/README.md#english) |
+| I build agents | [Compare roles and permissions (French)](gouvernance/matrice-acces.md) |
+| I write code | [Test the call log](code/README.md#real-code) |
+| I lead a team | [Choose what to automate and how to review it](commencer/premier-pas.md#teams) |
+
+A prompt cannot revoke permissions. To summarize a message, start without
+mailbox access. To send one, require approval in the application itself.
+
+## Where does this material come from?
+
+My background is in IT support. I have built and run my own agents since
+February 2026. These [27 incidents](incidents/README.md#incidents-in-depth)
+show what went wrong and what changed. The index is bilingual, the
+individual reports are in French.
+
+[Case study (PDF, French)](etude-de-cas.pdf) · [Contribute](CONTRIBUTING.md#english) · [Report privately](SECURITY.md#english)
+
+## Historical figures (recounted on November 14, 2026)
 
 | Measure | Value |
 |---|---|
@@ -62,15 +82,11 @@ monitoring, backups, system health checks. Real anonymized example:
 
 ## Governance
 
-Every agent has a written access scope, never assumed: which folders it can
-read, which tools it can call, which secrets it is forbidden to touch even on
-explicit request. Stop rules exist for risky actions (never a mass send,
-never a deletion without confirmation, never reading certain credentials even
-if asked again later). Every action leaves a readable trace. Details and a
-real anonymized example: `gouvernance/matrice-acces.md` and
-`gouvernance/audit-exemple-anonymise.md`. The concrete rules that came out
-of it, copyable for your own fleet: `gouvernance/regles-a-copier.md`. Real
-code that applies these principles: `code/`.
+The [access matrix](gouvernance/matrice-acces.md) describes intended
+boundaries, not proof of enforcement. Compare actual permissions with
+this [audit sample](gouvernance/audit-exemple-anonymise.md) in French.
+Try the [instructions and checks](gouvernance/regles-a-copier.md#stay-in-control-of-your-ai)
+or [inspect the code](code/README.md#real-code).
 
 ## What broke
 
@@ -133,13 +149,9 @@ oversight: it does not self-correct, I write every rule after every failure.
 
 ## And in a company?
 
-The same principle holds at any scale: specialized agents, a written scope
-per agent, a trace of every action, and a stop rule before opening a new
-access. The costliest failure is never an agent's reasoning, it is the
-infrastructure nobody keeps watching because it worked yesterday: a shared
-credential, a dependency installed without measuring its side effect, an
-alert someone forgot to configure. Bringing AI into an existing system, with
-its constraints, is exactly what this repository documents.
+Start with a measurable process, not a model choice. [Audit, integrate
+and govern](commencer/premier-pas.md#teams): try fictional cases, compare
+with manual work and name the person who can stop the automation.
 
 ## Contact
 

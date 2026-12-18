@@ -1,7 +1,11 @@
-> EN summary: Access matrix for all 9 agents: what each can read, write, and
+> EN summary: Documented permissions for 9 agents: what each can read, write, and
 > is forbidden from touching even on repeated explicit request.
 
 # Matrice des accès par agent
+
+Neuf profils sont documentés ici. Le dixième, [Hermes](../agents/hermes.md),
+n’a pas de ligne validée dans cette matrice. N’en déduisez aucun droit.
+Vérifiez les permissions effectives dans les outils et le système.
 
 Chaque agent a un périmètre écrit, pas supposé. Un accès qui n'est pas listé
 ici n'existe pas pour cet agent, même si l'information est techniquement
@@ -30,8 +34,8 @@ accessible ailleurs sur le système.
    identifiant, jamais l'afficher.
 4. **Clause d'arrêt.** Face à un obstacle, un agent s'arrête et signale,
    jamais de contournement silencieux.
-5. **Traçabilité.** Toute action laisse un journal relisible : entrée,
-   décision, sortie.
+5. **Traçabilité.** Consigner la décision et le statut, sans contenu
+   privé. Vérifier la trace dans le système concerné.
 
 ## Comment cette matrice est tenue à jour
 

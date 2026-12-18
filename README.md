@@ -1,20 +1,40 @@
-[lire aussi : README.en.md (English version)](README.en.md)
-
 # Secret Agent
 
-Un système de 10 agents IA spécialisés, que je conçois et j'exploite au
-quotidien depuis février 2026. Je ne suis pas développeur de formation : je
-viens du support informatique, neuf ans de terrain.
+[English](README.en.md) · [Premiers pas](commencer/premier-pas.md) · [Glossaire](commencer/glossaire.md)
 
-**Ce que vous trouverez ici :** des incidents réels documentés avec leur
-cause et leur correctif (`## Ce qui a cassé`), une étude de cas complète en
-PDF racontant ces échecs (`etude-de-cas.pdf`), du code réel qui applique les
-règles de gouvernance décrites plus bas (`code/`), et une checklist de
-sécurité à copier pour votre propre flotte d'agents
-(`gouvernance/regles-a-copier.md`). Ce dépôt montre l'architecture, les
-règles et ce qui a cassé en cours de route, pas une démonstration.
+**Comprendre l’IA. En rester responsable.**
 
-## Les chiffres du jour (recomptés le 14 novembre 2026)
+Un assistant lit « remboursement demandé » et écrit « remboursement
+accepté ». Enverriez-vous ce message ? Avant de lui demander de mieux
+répondre, repérez le mot qu’il n’avait pas le droit d’inventer.
+
+**[Faire le premier exercice](commencer/premier-pas.md)** · Sans code,
+sans installation et sans données personnelles. Même sans compte IA.
+
+## Que voulez-vous faire ?
+
+| Votre objectif | Par où commencer |
+|---|---|
+| Je découvre l’IA | [Vérifier une réponse avant de la croire](commencer/premier-pas.md) |
+| Je travaille avec un assistant | [Choisir une consigne à copier](prompts/README.md) |
+| Je construis mes agents | [Comparer les rôles et les accès](gouvernance/matrice-acces.md) |
+| Je développe | [Tester le journal des appels](code/README.md) |
+| Je dirige une équipe | [Décider quoi automatiser et comment le contrôler](commencer/premier-pas.md#équipe) |
+
+Une consigne ne retire aucun droit à un outil. Pour un résumé, commencez
+sans accès à la messagerie. Pour un envoi, exigez une validation dans
+l’application, pas seulement une promesse dans la conversation.
+
+## D’où viennent ces ressources ?
+
+Je viens du support informatique. Depuis février 2026, je conçois et
+j’exploite mes propres agents. Je publie [27 incidents](incidents/README.md)
+pour que vous puissiez reconnaître une erreur, la corriger et vérifier
+que votre solution tient dans une autre situation.
+
+[Étude de cas (PDF)](etude-de-cas.pdf) · [Contribuer](CONTRIBUTING.md) · [Signaler un risque en privé](SECURITY.md)
+
+## Repères historiques (recomptés le 14 novembre 2026)
 
 | Mesure | Valeur |
 |---|---|
@@ -63,16 +83,11 @@ veille, sauvegardes, vérifications de santé du système. Exemple réel anonymi
 
 ## Gouvernance
 
-Chaque agent a un périmètre d'accès écrit, pas supposé : quels dossiers il lit,
-quels outils il peut appeler, quels secrets lui sont interdits même sur demande
-explicite. Des règles d'arrêt existent pour les actions à risque (jamais
-d'envoi de masse, jamais de suppression sans confirmation, jamais de lecture
-de certains identifiants même si je le redemande plus tard). Chaque action
-laisse une trace relisible. Détail et exemple réel anonymisé :
-`gouvernance/matrice-acces.md` et `gouvernance/audit-exemple-anonymise.md`.
-Les règles concrètes qui en découlent, copiables pour votre propre flotte :
-`gouvernance/regles-a-copier.md`. Du code réel qui applique ces principes :
-`code/`.
+Le [tableau des accès](gouvernance/matrice-acces.md) décrit des règles,
+pas une preuve de leur application. Comparez-les aux droits réels et
+consultez cet [extrait d’audit](gouvernance/audit-exemple-anonymise.md).
+Pour essayer : [consignes et tests](gouvernance/regles-a-copier.md).
+Pour comprendre ce que vérifie le code : [scripts](code/README.md).
 
 ## Ce qui a cassé
 
@@ -141,14 +156,10 @@ moi qui écris chaque règle après chaque échec.
 
 ## Et en entreprise ?
 
-Le même principe tient à toute échelle : des agents spécialisés, un périmètre
-écrit par agent, une trace de chaque action, et une règle d'arrêt avant
-d'ouvrir un nouvel accès. L'erreur la plus coûteuse n'est jamais le
-raisonnement d'un agent, c'est l'infrastructure qu'on cesse de regarder parce
-qu'elle marchait hier : un identifiant partagé, une dépendance installée sans
-mesurer son effet de bord, une alerte qu'on a oublié de configurer. Faire
-entrer l'IA dans un système existant, avec ses contraintes, c'est exactement
-ce que ce dépôt documente.
+Pour une équipe, je commencerais par un processus mesurable, pas par
+un choix de modèle. [Auditer, intégrer, gouverner](commencer/premier-pas.md#équipe) :
+essayez sur des demandes fictives, comparez au travail manuel et
+identifiez la personne qui peut arrêter l’automatisation.
 
 ## Contact
 

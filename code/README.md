@@ -2,9 +2,8 @@
 
 # Code réel
 
-Trois scripts réels, nettoyés de toute donnée personnelle ou employeur,
-mais la logique est inchangée. Chacun existe parce qu'un incident précis
-l'a rendu nécessaire.
+Trois exemples à adapter. Les tests du journal utilisent des données
+fictives et ne lancent aucun agent.
 
 ## `audit_accents.py`
 
@@ -22,12 +21,23 @@ python3 audit_accents.py "le cout du modele"
 
 ## `appel_agent.py`
 
-**Pourquoi il existe :** une capacité d'appel inter-agents, réservée à un
-agent relais central, avec des garde-fous explicites. Un agent central peut
-solliciter un autre agent pour une question précise, jamais pour lui
-déléguer une tâche entière. Chaque appel est sans état et systématiquement
-journalisé. Si l'agent sollicité n'est pas le bon interlocuteur, il le dit
-et recommande un autre agent, sans jamais enchaîner de lui-même.
+Depuis la racine du dépôt, avec Python 3.9 ou plus récent :
+
+```sh
+python3 -B -m unittest discover -s tests -v
+```
+
+[Tests](../tests/test_appel_agent.py) : succès, refus, erreur, délai
+et exécutable absent. Le processus externe est simulé. Le journal de
+ce script conserve la cible autorisée (ou une mention de refus),
+l’heure, le statut et la durée. L’argument de motif reste accepté pour
+compatibilité. Les erreurs ne renvoient plus les sorties brutes.
+Les anciens journaux ne sont pas nettoyés par cette modification.
+
+Le script contrôle la cible, pas l’identité de l’appelant. Restreignez
+l’exécution et l’accès au journal. N’utilisez pas de secrets : les
+arguments, l’historique du terminal et la réponse peuvent être visibles.
+Ne relancez pas un appel incertain sans vérifier son effet.
 
 ## `check_firewall_exception.py`
 
@@ -45,8 +55,7 @@ incident.
 
 # Real code
 
-Three real scripts, cleaned of any personal or employer data, logic
-unchanged. Each one exists because a specific incident made it necessary.
+Three examples to adapt. Log tests use synthetic data and no live agent.
 
 ## `audit_accents.py`
 
@@ -57,11 +66,19 @@ positives.
 
 ## `appel_agent.py`
 
-An inter-agent call capability, reserved for one central relay agent, with
-explicit guardrails. A central agent can ask another agent a precise
-question, never hand it a full task. Every call is stateless and always
-logged. If the agent asked is the wrong fit, it says so and recommends
-another agent, never chaining on its own.
+From the repository root with Python 3.9 or later:
+
+```sh
+python3 -B -m unittest discover -s tests -v
+```
+
+[Tests](../tests/test_appel_agent.py) simulate success, denial, errors,
+timeout and missing executable. This log keeps the allowed target or a
+denial label, timestamp, status and duration. The reason argument stays
+for compatibility. Errors no longer return raw process output. Previous
+logs are not scrubbed. The script checks the target, not caller identity.
+Restrict execution and log access. Never pass secrets: arguments, shell
+history and replies may be visible. Check uncertain effects before retrying.
 
 ## `check_firewall_exception.py`
 
