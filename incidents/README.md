@@ -2,10 +2,9 @@
 
 # Incidents, en profondeur
 
-25 incidents réels, sur les 27 retrouvés depuis février 2026.
-Les deux derniers restent volontairement non publiés, pour des raisons
-confidentielles. Chaque incident suit le même gabarit : Problème,
-Symptômes, Conséquences, Solution, Règle qui en découle.
+27 incidents réels recensés depuis février 2026. Chaque incident suit
+le même gabarit : Problème, Symptômes, Conséquences, Solution,
+Règle qui en découle.
 
 1. [Recherche bloquante](01-recherche-bloquante.md), 3 mai 2026
 2. [Protocole inventé](02-protocole-invente.md), 3 mai 2026
@@ -32,6 +31,8 @@ Symptômes, Conséquences, Solution, Règle qui en découle.
 23. [Format illisible sur mobile](23-format-illisible-mobile.md), 30 avril 2026
 24. [Gabarit non respecté](24-gabarit-non-respecte.md), 26 mai 2026
 25. [Exercice faussé](25-exercice-fausse.md), 18 mai 2026
+26. [Correction non mémorisée](26-correction-non-memorisee.md), 20-21 avril 2026
+27. [Transmission non vérifiée](27-transmission-non-verifiee.md), 20 juillet 2026
 
 Ce dépôt est vivant, pas un instantané figé : tout nouvel incident
 rencontré s'y ajoutera.
@@ -40,10 +41,9 @@ rencontré s'y ajoutera.
 
 # Incidents, in depth
 
-25 real incidents, out of the 27 found since February 2026. The last two
-are deliberately kept unpublished, for confidentiality reasons. Each
-incident follows the same template: Problem, Symptoms, Consequences,
-Fix, Rule that came out of it. The detailed files are written in French.
+27 real incidents documented since February 2026. Each incident follows
+the same template: Problem, Symptoms, Consequences, Fix, Rule that came
+out of it. The detailed files are written in French.
 
 1. [Blocking search](01-recherche-bloquante.md), May 3, 2026
 2. [Invented protocol](02-protocole-invente.md), May 3, 2026
@@ -70,6 +70,8 @@ Fix, Rule that came out of it. The detailed files are written in French.
 23. [Format unreadable on mobile](23-format-illisible-mobile.md), April 30, 2026
 24. [Template not followed](24-gabarit-non-respecte.md), May 26, 2026
 25. [Skewed exercise](25-exercice-fausse.md), May 18, 2026
+26. [Correction not retained](26-correction-non-memorisee.md), April 20-21, 2026
+27. [Unverified email transmission](27-transmission-non-verifiee.md), July 20, 2026
 
 This repository is alive, not a frozen snapshot: any new incident
 encountered will be added here.
